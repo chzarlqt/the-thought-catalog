@@ -1,0 +1,24 @@
+body{
+    background-color: black;
+}
+.head{
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    font-family: libre baskerville, serif; 
+    margin-top: 20px;
+}
+.poster{
+    width: 46%;
+    border: 4px solid white;
+    margin-left: 27%;
+    
+
+}
+.text{
+    color:white;
+    font-size: 20px;
+    font-family: libre baskerville,serif;
+    margin-left: 25%;
+    margin-top: 20px;
+}
